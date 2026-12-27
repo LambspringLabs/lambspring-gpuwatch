@@ -1,0 +1,9 @@
+# Runtime and test dependencies for gpuwatch (Windows x64)
+# Note: install nvidia-ml-py (not the deprecated pynvml package).
+nvidia-ml-py
+psutil
+rich
+
+# Optional build and asset tools:
+# pyinstaller  # for build.cmd standalone executable packaging
+# pillow       # for make_icon.py icon regeneration

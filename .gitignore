@@ -1,0 +1,8 @@
+build/
+dist/
+__pycache__/
+*.pyc
+*.log
+# The built exe is attached to GitHub releases instead of committed.
+gpuwatch.exe
+*.previous-*
